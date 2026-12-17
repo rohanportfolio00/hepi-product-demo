@@ -607,7 +607,7 @@ html.fastrr-icon-pending shopify-account { visibility: hidden; }
 <meta name="request-id" content="3e211f09-b28f-427b-bc89-80c5ef7d6549-1797496480">
 <style>@media(max-width:767px){.m-logo--mobile .m-logo__image{max-width:104px!important;margin-inline:auto}.m-logo--mobile .m-logo__image img{width:100%;height:auto}}</style><link rel="icon" type="image/png" sizes="64x64" href="./hepi-favicon.png">
 <style>
-.m-product-media--slider .swiper-container,.m-product-media--slider .nav-swiper-container{opacity:1}
+.m-product-media--slider .swiper-container,.m-product-media--slider .nav-swiper-container{opacity:1!important;visibility:visible!important}
 .hepi-gallery-fallback .m-product-media--slider__images .swiper-wrapper{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;transform:none!important}
 .hepi-gallery-fallback .m-product-media--slider__images .swiper-slide{flex:0 0 100%;width:100%!important;scroll-snap-align:start}
 .hepi-gallery-fallback .m-product-media--slider__thumbnails .swiper-wrapper{transform:none!important}
@@ -3902,7 +3902,7 @@ document.addEventListener('click', e => {
 },true);
 
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('media-gallery').forEach(g => {
+  document.querySelectorAll('media-gallery,media-gallery-mobile').forEach(g => {
     const host=g.querySelector('.m-product-media--slider__images .swiper-container');
     const track=host?.querySelector('.swiper-wrapper');
     if(!track || host.swiper || /swiper-(container-)?initialized/.test(host.className)) return;
